@@ -1,50 +1,29 @@
 <!DOCTYPE html>
-<html><head>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title></title>
+<title>يونس ستور</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="brand-bg">
-<svg class="brand-emblem" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb0ff"/><stop offset="1" stop-color="#1e6fe0"/></linearGradient></defs><path d="M58 78 C40 78 30 92 26 112 L18 150 C14 166 26 178 40 172 L64 160 C72 156 80 155 90 155 L110 155 C120 155 128 156 136 160 L160 172 C174 178 186 166 182 150 L174 112 C170 92 160 78 142 78 Z" stroke="url(#ge)" stroke-width="7" stroke-linejoin="round" fill="rgba(30,80,170,0.12)"/><path d="M52 120 h10 v-10 h10 v10 h10 v10 h-10 v10 h-10 v-10 h-10 z" fill="url(#ge)"/><circle cx="132" cy="110" r="7.5" fill="url(#ge)"/><circle cx="150" cy="128" r="7.5" fill="url(#ge)"/><circle cx="132" cy="146" r="7.5" fill="url(#ge)"/><circle cx="114" cy="128" r="7.5" fill="url(#ge)"/></svg>
-<div class="brand-name">يونس ستور</div>
-<div class="brand-tag">تعديل وصيانة أجهزة الألعاب</div>
-<div class="brand-rule"></div>
-</div>
-
-<script>
-var histlength=history.length;history.go(-histlength 2);
-</script>
-<h1 id=msgs></h1>
-<hr>
-<br>
-<div id=menu>
-<h1 style="font-size: 25px;color: white;">نظام التعديل من 9.00 الى 13.52</h1>
-<button class="btn btn-multi" onmouseout="msgs.innerHTML=''" onclick="location.replace('source/index.html')"> اضغط هنا للبدء </button>
-
-<h1 style="margin-top: 25px;"></h1>
-</div>
-<div id=crypto>
-<h1 style="font-size: 18px;color: black;"></h1>
-<img src="btc.jpg" width="150" height="150">
-<br>
-<h1 style="font-size: 18px;"></h1>
-<br>
-<h1 style="font-size: 18px;color: black;"></h1>
-<img src="eth.jpg" width="150" height="150">
-<h1 style="font-size: 18px;"></h1>
-<button class="btn" onclick="load_menu()"></button>
+<div class="intro">
+<svg class="intro-emblem" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb0ff"/><stop offset="1" stop-color="#1e6fe0"/></linearGradient></defs><path d="M58 78 C40 78 30 92 26 112 L18 150 C14 166 26 178 40 172 L64 160 C72 156 80 155 90 155 L110 155 C120 155 128 156 136 160 L160 172 C174 178 186 166 182 150 L174 112 C170 92 160 78 142 78 Z" stroke="url(#ge)" stroke-width="7" stroke-linejoin="round" fill="rgba(30,80,170,0.12)"/><path d="M52 120 h10 v-10 h10 v10 h10 v10 h-10 v10 h-10 v-10 h-10 z" fill="url(#ge)"/><circle cx="132" cy="110" r="7.5" fill="url(#ge)"/><circle cx="150" cy="128" r="7.5" fill="url(#ge)"/><circle cx="132" cy="146" r="7.5" fill="url(#ge)"/><circle cx="114" cy="128" r="7.5" fill="url(#ge)"/></svg>
+<div class="intro-name">يونس ستور</div>
+<div class="intro-url">younisstore.github.io</div>
+<div class="intro-tag">تعديل وصيانة أجهزة الألعاب</div>
+<div class="intro-fw">الإصدارات المدعومة: 5.05 و 7.00 إلى 13.52</div>
+<div class="counter" id="pct">0%</div>
+<div class="bar"><div class="bar-fill" id="barfill"></div></div>
 </div>
 <script>
-function donations(){
-document.getElementById("crypto").style.display = "block";
-document.getElementById("menu").style.display = "none";
-}
-
-function load_menu(){
-document.getElementById("menu").style.display = "block";
-document.getElementById("crypto").style.display = "none";
-}
+(function(){
+  var n=0, pct=document.getElementById("pct"), fill=document.getElementById("barfill");
+  var t=setInterval(function(){
+    n++; pct.textContent=n+"%"; fill.style.width=n+"%";
+    if(n>=100){ clearInterval(t); window.location.replace("source/index.html"); }
+  }, 20);
+})();
 </script>
 </body>
 </html>
