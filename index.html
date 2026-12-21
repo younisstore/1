@@ -3,27 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="refresh" content="0; url=source/index.html">
 <title>يونس ستور</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="intro">
-<img class="intro-logo" src="younis-logo.png" alt="يونس ستور">
-<div class="intro-name">يونس ستور</div>
-<div class="intro-url">younisstore.github.io</div>
-<div class="intro-tag">تعديل وصيانة أجهزة الألعاب</div>
-<div class="intro-fw">الإصدارات المدعومة: 5.05 و 7.00 إلى 13.52</div>
-<div class="counter" id="pct">0%</div>
-<div class="bar"><div class="bar-fill" id="barfill"></div></div>
-</div>
-<script>
-(function(){
-  var n=0, pct=document.getElementById("pct"), fill=document.getElementById("barfill");
-  var t=setInterval(function(){
-    n++; pct.textContent=n+"%"; fill.style.width=n+"%";
-    if(n>=100){ clearInterval(t); window.location.replace("source/index.html"); }
-  }, 20);
-})();
-</script>
+<script>window.location.replace("source/index.html");</script>
 </body>
 </html>
