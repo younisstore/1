@@ -147,15 +147,13 @@ a {
     display:inline-block; width:auto; max-width:88vw; margin:0 !important; padding:26px 36px;
     font-size:34px !important; font-weight:800; color:#faf5ff;
     background:rgba(20,10,36,0.82); border:2px solid rgba(124,58,237,0.70); border-radius:20px;
-    text-shadow:0 2px 12px rgba(0,0,0,0.9);
-    box-shadow:0 0 34px rgba(124,58,237,0.50), inset 0 0 22px rgba(249,115,22,0.12);
+    text-shadow:0 2px 8px rgba(0,0,0,0.9);
+    box-shadow:0 0 14px rgba(124,58,237,0.35);
 }
 .activation::before{
-    content:""; display:block; width:46px; height:46px; margin:0 auto 18px;
-    border:5px solid rgba(124,58,237,0.22); border-top-color:#f97316; border-radius:50%;
-    animation:spin 0.9s linear infinite;
+    content:""; display:block; width:14px; height:14px; margin:0 auto 16px;
+    background:#f97316; border-radius:50%;
 }
-@keyframes spin{ to{ transform:rotate(360deg); } }
 
 
 /* ===== شعار واسم المحل بالخلفية ===== */
